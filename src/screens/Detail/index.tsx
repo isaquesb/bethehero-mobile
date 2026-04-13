@@ -39,7 +39,7 @@ export function Detail({ route, navigation }: Props) {
     <View>
       <View style={styles.header}>
         <Image source={logoImg} />
-        <TouchableOpacity style={styles.detailsButton} onPress={navigateBack}>
+        <TouchableOpacity testID="back-button" style={styles.detailsButton} onPress={navigateBack}>
           <Feather name="arrow-left" size={28} color="#E02041" />
         </TouchableOpacity>
       </View>

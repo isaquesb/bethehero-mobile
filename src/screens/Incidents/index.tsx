@@ -34,6 +34,9 @@ export function Incidents({ navigation }: Props) {
       setIncidents(prev => [...prev, ...response.data]);
       setPage(prev => prev + 1);
       setTotal(totalCount);
+    } catch {
+      // Network/API error: silently swallow — list stays in last known state.
+      // A production app would set an error state here; out of scope for this phase.
     } finally {
       setLoading(false);
     }
