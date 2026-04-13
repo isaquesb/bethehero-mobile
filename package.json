@@ -1,21 +1,22 @@
 {
-  "name": "expo55_scaffold",
+  "name": "bethehero-mobile",
   "version": "1.0.0",
   "main": "index.ts",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "test": "jest"
   },
   "dependencies": {
-    "expo": "~54.0.33",
-    "expo-status-bar": "~3.0.9",
-    "react": "19.1.0",
-    "react-native": "0.81.5"
+    "expo": "~55.0.15",
+    "expo-status-bar": "~2.2.3",
+    "react": "~19.1.0",
+    "react-native": "~0.81.6"
   },
   "devDependencies": {
-    "@types/react": "~19.1.0",
+    "@types/react": "~19.1.4",
     "typescript": "~5.9.2"
   },
   "private": true
