@@ -22,6 +22,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     },
   },
   web: { favicon: './assets/favicon.png' },
+  plugins: ['expo-font'],
   extra: {
     apiUrl: process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:3333',
   },
